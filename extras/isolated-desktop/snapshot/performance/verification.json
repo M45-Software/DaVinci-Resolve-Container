@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-13",
+  "user_observation": "Resolve reports about24fps while viewer stutters",
+  "resolve_pid_unchanged": 94243,
+  "display": ":91",
+  "dimensions": [
+    3840,
+    2068
+  ],
+  "accelerated": true,
+  "renderer": "AMD Radeon RX7900XT",
+  "prior_viewer_auto_select": true,
+  "prior_observed_encoding": "Tight",
+  "current_viewer_auto_select": false,
+  "current_encoding": "Raw",
+  "full_color": true,
+  "jpeg": false,
+  "poll_wait_ms": 5,
+  "defer_ms": 1,
+  "wait_bog": false,
+  "resolve_restarted": false,
+  "timeline_changes": false,
+  "footage_rendered": false,
+  "playback_acceptance": "User confirms: Yes, playback looks smooth",
+  "frame_rate_benchmark": "No validated end-to-end FPS result; discarded GLX probe was not a valid presentation-rate measurement."
+}

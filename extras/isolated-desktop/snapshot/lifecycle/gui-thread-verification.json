@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-16",
+  "resolve_pids_before": [
+    347647
+  ],
+  "resolve_pids_after": [
+    347647
+  ],
+  "launch_lease_expired": true,
+  "idle_stop_refused": true,
+  "message": "Resolve is still running; runtime left intact.",
+  "container": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 346457,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-11-16T16:40:47.445201763Z",
+    "FinishedAt": "2026-11-16T16:34:10.990801791Z"
+  },
+  "regression_tests": 7,
+  "actual_gui_close_tested": false
+}

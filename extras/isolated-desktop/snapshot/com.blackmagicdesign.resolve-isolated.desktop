@@ -1,0 +1,17 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=DaVinci Resolve (Isolated Desktop)
+GenericName=Video Editor
+Comment=Open Resolve on its GPU desktop without taking over the host mouse
+Exec=/home/dist/.local/bin/davinci-resolve-desktop
+Icon=/opt/resolve/graphics/DV_Resolve.png
+Terminal=false
+StartupNotify=false
+StartupWMClass=Vncviewer
+Categories=AudioVideo;Video;AudioVideoEditing;
+Actions=Viewer;
+
+[Desktop Action Viewer]
+Name=Open Resolve Viewer
+Exec=/home/dist/.local/bin/davinci-resolve-desktop --viewer-only

@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+resolve_runtime_base='/media/dist/2TB-SSD/CTC MCP/maintenance/resolve-isolated-display'
+cleanup_runtime() {
+  local resolve_exit_status=$?
+  trap - EXIT
+  python3 "$resolve_runtime_base/runtime_lifecycle.py" stop --launcher-pid "$$" >/dev/null || true
+  exit "$resolve_exit_status"
+}
+trap cleanup_runtime EXIT
+trap 'exit 129' HUP
+trap 'exit 130' INT
+trap 'exit 143' TERM
+python3 "$resolve_runtime_base/start-display.py" --launch --launcher-pid "$$" >/dev/null
+if [ "${RESOLVE_OPEN_VIEWER:-1}" = 1 ]; then
+  python3 '/media/dist/2TB-SSD/CTC MCP/maintenance/resolve-isolated-display/launch-desktop.py' --viewer-only
+fi
+env RESOLVE_ISOLATED_READY=1 DISPLAY=:91 XAUTHORITY=/run/user/1000/resolve-isolated/Xauthority /home/dist/.local/bin/davinci-resolve-docker "$@"

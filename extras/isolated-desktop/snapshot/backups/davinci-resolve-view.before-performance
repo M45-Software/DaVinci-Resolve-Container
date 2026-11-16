@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+python3 '/media/dist/2TB-SSD/CTC MCP/maintenance/resolve-isolated-display/start-display.py' >/dev/null
+exec docker exec -u dist -e DISPLAY="${DISPLAY:-:0}" -e XAUTHORITY="${XAUTHORITY:-$HOME/.Xauthority}" davincibox-docker vncviewer -PasswordFile=/run/user/1000/resolve-isolated/vnc-passwd -Shared=1 -RemoteResize=0 -FullColor=1 -PreferredEncoding=Raw -NoJPEG=1 -AcceptClipboard=0 -SendClipboard=0 -DesktopSize=2560x1440 127.0.0.1::5909

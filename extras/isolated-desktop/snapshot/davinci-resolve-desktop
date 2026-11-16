@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 '/media/dist/2TB-SSD/CTC MCP/maintenance/resolve-isolated-display/launch-desktop.py' "$@"

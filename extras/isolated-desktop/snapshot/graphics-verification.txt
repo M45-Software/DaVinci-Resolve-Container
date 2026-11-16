@@ -1,0 +1,40 @@
+name of display: :91
+display: :91  screen: 0
+direct rendering: Yes
+Extended renderer info (GLX_MESA_query_renderer):
+    Vendor: AMD (0x1002)
+    Device: AMD Radeon RX 7900 XT (radeonsi, navi31, LLVM 17.0.6, DRM 3.64, 6.8.0-149-generic) (0x744c)
+    Version: 23.3.6
+    Accelerated: yes
+    Video memory: 20480MB
+    Unified memory: no
+    Preferred profile: core (0x1)
+    Max core profile version: 4.6
+    Max compat profile version: 4.6
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.2
+Memory info (GL_ATI_meminfo):
+    VBO free memory - total: 18640 MB, largest block: 18640 MB
+    VBO free aux. memory - total: 31628 MB, largest block: 31628 MB
+    Texture free memory - total: 18640 MB, largest block: 18640 MB
+    Texture free aux. memory - total: 31628 MB, largest block: 31628 MB
+    Renderbuffer free memory - total: 18640 MB, largest block: 18640 MB
+    Renderbuffer free aux. memory - total: 31628 MB, largest block: 31628 MB
+Memory info (GL_NVX_gpu_memory_info):
+    Dedicated video memory: 20480 MB
+    Total available memory: 52312 MB
+    Currently available dedicated video memory: 18640 MB
+OpenGL vendor string: AMD
+OpenGL renderer string: AMD Radeon RX 7900 XT (radeonsi, navi31, LLVM 17.0.6, DRM 3.64, 6.8.0-149-generic)
+OpenGL core profile version string: 4.6 (Core Profile) Mesa 23.3.6
+OpenGL core profile shading language version string: 4.60
+OpenGL core profile context flags: (none)
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 4.6 (Compatibility Profile) Mesa 23.3.6
+OpenGL shading language version string: 4.60
+OpenGL context flags: (none)
+OpenGL profile mask: compatibility profile
+
+OpenGL ES profile version string: OpenGL ES 3.2 Mesa 23.3.6
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20

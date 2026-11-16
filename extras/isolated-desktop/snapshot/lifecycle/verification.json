@@ -1,0 +1,35 @@
+{
+  "actual_resolve_launched": false,
+  "projects_opened": false,
+  "client_exit": {
+    "restart_from_stopped": true,
+    "gpu_accelerated": true,
+    "active_client_stop_refused": true,
+    "container_stopped_automatically": true,
+    "viewer_and_resize_stopped": true,
+    "private_sockets_removed": true
+  },
+  "failed_launch": {
+    "nonzero_status_preserved": true,
+    "container_stopped_by_exit_trap": true,
+    "private_sockets_removed": true
+  },
+  "idle_and_reconnect": {
+    "unused_display_stopped_automatically": true,
+    "mcp_connection_did_not_start_container": true,
+    "viewer_only_did_not_start_container": true
+  },
+  "final_state": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 143,
+    "Error": "",
+    "StartedAt": "2026-11-14T00:45:52.527585167Z",
+    "FinishedAt": "2026-11-14T00:45:58.008480245Z"
+  }
+}
