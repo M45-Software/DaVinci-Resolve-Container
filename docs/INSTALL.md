@@ -193,7 +193,7 @@ Or pass an explicit path:
 
 ```bash
 RESOLVE_EDITION=Resolve \
-RESOLVE_ZIP="$HOME/Downloads/DaVinci_Resolve_21.1.2_Linux.zip" \
+RESOLVE_ZIP="$HOME/Downloads/DaVinci_Resolve_21.2.1_Linux.zip" \
 ./quickstart.sh
 ```
 
