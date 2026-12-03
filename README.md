@@ -12,7 +12,7 @@
   <strong>Ubuntu · Debian · Fedora · Arch Linux · AMD · NVIDIA</strong>
 </p>
 
-Run **DaVinci Resolve Studio or Free 21.1.2** on Ubuntu, Fedora, Arch Linux,
+Run **DaVinci Resolve Studio or Free 21.2.1** on Ubuntu, Fedora, Arch Linux,
 Kubuntu, and other Linux desktops using a Docker-backed Distrobox container.
 The setup supports **AMD ROCm/OpenCL** and **NVIDIA CUDA/OpenCL** GPUs without
 replacing the graphics drivers on your host.
@@ -38,7 +38,7 @@ replacing the graphics drivers on your host.
 
 | Component          | Status                                                                |
 | ------------------ | --------------------------------------------------------------------- |
-| DaVinci Resolve    | Studio and Free 21.1.2 build 10                                         |
+| DaVinci Resolve    | Studio and Free 21.2.1 build 7                                         |
 | AMD                | ROCm/OpenCL; tested with Radeon RX 7900 XT on X11                     |
 | NVIDIA             | CUDA and OpenCL via NVIDIA Container Toolkit; hardware testing wanted |
 | Host distributions | Ubuntu/Debian, Fedora, Arch, and related distributions                |
@@ -49,8 +49,8 @@ Blackmagic Design's Linux requirements still apply, including a supported
 discrete GPU and sufficient RAM/VRAM. The installation guide covers complete
 distro-specific host, AMD ROCm/OpenCL, and NVIDIA Container Toolkit setup.
 
-See [Resolve 21.2 changes](docs/RELEASE-NOTES.md) for release highlights and
-the container update details.
+See [Blackmagic Design's release notes](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion)
+for Resolve 21.2.1 changes.
 
 ## Quick Start
 
@@ -82,7 +82,7 @@ You can also provide its exact location:
 
 ```bash
 RESOLVE_EDITION=Resolve \
-RESOLVE_ZIP="$HOME/Downloads/DaVinci_Resolve_21.1.2_Linux.zip" \
+RESOLVE_ZIP="$HOME/Downloads/DaVinci_Resolve_21.2.1_Linux.zip" \
 ./quickstart.sh
 ```
 
