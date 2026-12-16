@@ -67,8 +67,8 @@ requires personal registration.
 Default cache paths:
 
 ```text
-~/.cache/davinci-resolve-docker/DaVinci_Resolve_Studio_21.2.1_Linux.zip
-~/.cache/davinci-resolve-docker/DaVinci_Resolve_21.2.1_Linux.zip
+~/.cache/davinci-resolve-docker/DaVinci_Resolve_Studio_21.2.2_Linux.zip
+~/.cache/davinci-resolve-docker/DaVinci_Resolve_21.2.2_Linux.zip
 ```
 
 ## What Setup Changes

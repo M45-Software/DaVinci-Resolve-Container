@@ -20,13 +20,13 @@ overwrite_resolve="${OVERWRITE_RESOLVE:-0}"
 launch_after_setup="${LAUNCH_AFTER_SETUP:-0}"
 resolve_edition="${RESOLVE_EDITION:-Studio}"
 
-supported_resolve_version="21.2.1"
-supported_resolve_build="7"
+supported_resolve_version="21.2.2"
+supported_resolve_build="9"
 supported_image="fedora:39"
 recommended_shm_bytes=$((1 * 1024 * 1024 * 1024))
 minimum_nvidia_driver="580.119.02"
-studio_download_id="17d8525146cd4ec882787510c5199859"
-free_download_id="edcce46995db4c1287eb4c008c725072"
+studio_download_id="d1c3ff4332d14ffc904fbd7d1a80d6b9"
+free_download_id="30aae06357004b3e82c2e47f079e7fe9"
 
 resolve_version="${supported_resolve_version}"
 resolve_build="${supported_resolve_build}"
